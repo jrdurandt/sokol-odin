@@ -13,7 +13,7 @@ build_shader() {
     name=$1
     dir=examples/$name
     echo $dir
-    $shdc -i $dir/shader.glsl -o $dir/shader.odin -l glsl430:metal_macos:hlsl5 -f sokol_odin
+    $shdc -i $dir/shader.glsl -o $dir/shader.odin -l glsl430:metal_macos:hlsl5:spirv_vk -f sokol_odin
 }
 
 build_shader blend
