@@ -1,6 +1,7 @@
 .vscode/
 build/
 *.a
+*.so
 *.o
 *.lib
 *.obj
